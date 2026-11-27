@@ -1,13 +1,13 @@
 {
  "product": "ABUSY",
- "seq": 1795802226,
- "issuedAt": "2026-11-27T17:57:06.887Z",
- "revoked": [
+ "seq": 1795802518,
+ "issuedAt": "2026-11-27T18:01:58.009Z",
+ "revoked": [],
+ "restored": [
   {
    "serial": "a8c99a4b1d174c58dec9d9a9",
-   "at": "2026-11-27T17:57:06.229Z"
+   "at": "2026-11-27T18:01:57.292Z"
   }
  ],
- "restored": [],
- "signature": "/jxV9RQMNj9Am1Rh/G4D+YfzQX/17d8d/lMaxi3PAC7o7jogy/pWwQ+lx0jWwky04fjxf4jQUqhYmI6F+0QEBA=="
+ "signature": "NJIuA7t6d6yRwflC9NjE64jHiXTIBX1G8iU2U59AnYlH0k8pt0pcIJpXktsYujcaKezZ9NNo+FzpSfYa+p0NBQ=="
 }
