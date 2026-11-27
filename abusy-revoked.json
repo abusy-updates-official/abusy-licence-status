@@ -1,0 +1,13 @@
+{
+ "product": "ABUSY",
+ "seq": 1795800021,
+ "issuedAt": "2026-11-27T17:20:21.948Z",
+ "revoked": [
+  {
+   "serial": "a8c99a4b1d174c58dec9d9a9",
+   "at": "2026-11-27T17:00:26.199Z"
+  }
+ ],
+ "restored": [],
+ "signature": "RSbVr5yke6OKDFcZDd5ohA7pIWr9Nf0pyzReiEB6b9Si8b8coZpftOCxX0tg0NDLo8JRidmh4j968Ho8AtTWCQ=="
+}
