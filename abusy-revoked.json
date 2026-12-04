@@ -1,7 +1,7 @@
 {
  "product": "ABUSY",
- "seq": 1796375993,
- "issuedAt": "2026-12-04T09:19:53.107Z",
+ "seq": 1796376004,
+ "issuedAt": "2026-12-04T09:20:04.392Z",
  "revoked": [
   {
    "serial": "1b43c710b88ff37e22135cf3",
@@ -24,17 +24,12 @@
  ],
  "backup": [
   {
-   "serial": "aeda3331946adcc9afa5dc12",
-   "at": "2026-12-04T06:12:40.104Z",
-   "cred": "eyJzIjoiQ3JtUEFsdWdDS3ZzVGZDeXRReVAwUT09IiwiaSI6IkVzZTl0ZWFQZHNlY3g0cXgiLCJ0IjoiZ2FhVENxa3NDVUhhMWZYYnZudnV3UT09IiwiZCI6IndvNGJEWHcyL3lqZ1hMdnhZQ0RIenBqSlR6YlkwbGtXa0dwNlZTYk8zQkhwVzU2ZVVNS1ZweVRJN1hkb3dvVTZESDE3MURZM1Vlckk2NndNcm9Qa21RPT0ifQ=="
-  },
-  {
    "serial": "c3bd7f7688b01fca3769961c",
    "at": "2026-12-04T08:43:05.916Z",
-   "cred": "eyJzIjoiL0VVMzlGSytXSFk0bWNVNURkRG9OUT09IiwiaSI6IkJMejNFbzRrWnJqQTJYTXAiLCJ0IjoiVUFpT1V1NGVnYU9qbWNibVVBNmlQUT09IiwiZCI6ImxFNnRiQ1p0cmQ4Yk8yaVR3Y1hxMncwaW52UnJYK3ZYYnc0bzRWUmFCRjdQenJLeGE1b3RrRm9VUENBZDc3VU5WUDlEWFFQb2o0UWYvNVdlb01KOHhRPT0ifQ=="
+   "cred": "eyJzIjoiNm9RbXNQMGw3bTZWc3E1aWJ1N2dyQT09IiwiaSI6InJvVVZDZzlTQWtmUHhEQzQiLCJ0IjoiTE54S0JCZk9XY2llWWlrUTJ6Nk1YZz09IiwiZCI6IlNXYTZEQzJyKzBmQlZjdW1Ud3BFQ2hmTU94aXVKY3hTZG5yNmJsOW4wcU1UUGpnbXlwdVZ2SU81QlZVSEhXek9lOHJDSE5DaStBREJvZWwrTjlVQnBnPT0ifQ=="
   }
  ],
  "backupUrl": "https://script.google.com/macros/s/AKfycbwvdB4PF5_Qiej6uQNvYPFdVoCx58mY8uObFMKtnnOEXXaBxafgiPqXtIIkZsP12bG1vA/exec",
- "signature": "ZKrJw7Ef6izjMo5KmlN1BV2ryk8AgQk22phSwvaD4+NtpNwYX8narflVh9u/P/f+GnvhzWKO4gT7zWJ+aenxAg==",
- "backupSignature": "3eF6OIgKVOF6lQk5lLQ7X+94ENDTTx7k266e2xlhXJTnylRj3HAHO/+u5LajNGNc2obnbHGNdklaFcV3ffqtCg=="
+ "signature": "bUPH+UXf5diGUn67wpeS5gmyKkzdq0KV7Opws3GBO84mBP7T36ivdXdO6sM87Hy3PPnhsSYBKq6SmITCoP37CQ==",
+ "backupSignature": "nMppMc//feitx1QR8o99Gy+D2MC32594pyJc5LqbYfGGz4BzPbl2uJbtcptGLQpX7o6VLOMvmmzxW2HEbadcBA=="
 }
