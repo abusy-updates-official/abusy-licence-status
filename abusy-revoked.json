@@ -1,7 +1,7 @@
 {
  "product": "ABUSY",
- "seq": 1796373971,
- "issuedAt": "2026-12-04T08:46:11.720Z",
+ "seq": 1796375993,
+ "issuedAt": "2026-12-04T09:19:53.107Z",
  "revoked": [
   {
    "serial": "1b43c710b88ff37e22135cf3",
@@ -26,15 +26,15 @@
   {
    "serial": "aeda3331946adcc9afa5dc12",
    "at": "2026-12-04T06:12:40.104Z",
-   "cred": "eyJzIjoibmgxeDQ2M0ZjUmtWNVNFUWRpTkxGQT09IiwiaSI6IjFCRlZSRGlTdWxIcnJkYkkiLCJ0IjoiTDA3cU5vdGdxMWdrWXpNaS9zeHhsdz09IiwiZCI6IlVWYXdhR2kyMjNMcXJVZy8xeUM2c096NTduajU1Y001S1RYSUlZSkoyMlVKUGVkeG5KcGlPakNmYnluWjhaWUFMcEUrN0gzMUFJM2xvbG5pQ00rNGJnPT0ifQ=="
+   "cred": "eyJzIjoiQ3JtUEFsdWdDS3ZzVGZDeXRReVAwUT09IiwiaSI6IkVzZTl0ZWFQZHNlY3g0cXgiLCJ0IjoiZ2FhVENxa3NDVUhhMWZYYnZudnV3UT09IiwiZCI6IndvNGJEWHcyL3lqZ1hMdnhZQ0RIenBqSlR6YlkwbGtXa0dwNlZTYk8zQkhwVzU2ZVVNS1ZweVRJN1hkb3dvVTZESDE3MURZM1Vlckk2NndNcm9Qa21RPT0ifQ=="
   },
   {
-   "serial": "f7c43548038e7b86a648931c",
-   "at": "2026-12-04T06:14:09.292Z",
-   "cred": "eyJzIjoibUtVN1BkQVl4UFVSQ21wNVl0eFB6Zz09IiwiaSI6IkdQY2oxUWp5am5WU00rNEYiLCJ0IjoicDYwaE41QTU5dTFxWVc2RFhSSFl6Zz09IiwiZCI6Ilk3SjdHek5kUlp5OHlKc1RSZ2hNZnhqcWQ3RkRyUXduNmhlT3lpYXc3cU9HdVJnbnpQSG9CRUhYOUloR2NGQSsrOEhRMW15Zi9ZWEM5S1lHTVlIbG1RPT0ifQ=="
+   "serial": "c3bd7f7688b01fca3769961c",
+   "at": "2026-12-04T08:43:05.916Z",
+   "cred": "eyJzIjoiL0VVMzlGSytXSFk0bWNVNURkRG9OUT09IiwiaSI6IkJMejNFbzRrWnJqQTJYTXAiLCJ0IjoiVUFpT1V1NGVnYU9qbWNibVVBNmlQUT09IiwiZCI6ImxFNnRiQ1p0cmQ4Yk8yaVR3Y1hxMncwaW52UnJYK3ZYYnc0bzRWUmFCRjdQenJLeGE1b3RrRm9VUENBZDc3VU5WUDlEWFFQb2o0UWYvNVdlb01KOHhRPT0ifQ=="
   }
  ],
  "backupUrl": "https://script.google.com/macros/s/AKfycbwvdB4PF5_Qiej6uQNvYPFdVoCx58mY8uObFMKtnnOEXXaBxafgiPqXtIIkZsP12bG1vA/exec",
- "signature": "qzx5y7YYaZX8Ti1GqtPG27p0BiltUDvGB+0cuSBIgYDNN0WuoWv4oVBFNXuzuYqj+8sGDfvOFVxrSHwDw5roAw==",
- "backupSignature": "RlRF8HI87a2XGNQJiL+U2v3T4bqpzYXrMoDKEEygxjgYxhZhI/NvkI3JmyWFNkNTYA+vSHIS90vALGitAxhQDw=="
+ "signature": "ZKrJw7Ef6izjMo5KmlN1BV2ryk8AgQk22phSwvaD4+NtpNwYX8narflVh9u/P/f+GnvhzWKO4gT7zWJ+aenxAg==",
+ "backupSignature": "3eF6OIgKVOF6lQk5lLQ7X+94ENDTTx7k266e2xlhXJTnylRj3HAHO/+u5LajNGNc2obnbHGNdklaFcV3ffqtCg=="
 }
