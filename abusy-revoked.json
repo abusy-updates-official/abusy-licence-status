@@ -1,7 +1,7 @@
 {
  "product": "ABUSY",
- "seq": 1796062233,
- "issuedAt": "2026-11-30T18:10:33.416Z",
+ "seq": 1796355162,
+ "issuedAt": "2026-12-04T03:32:42.808Z",
  "revoked": [
   {
    "serial": "1eedfdc658a6cd666c078332",
@@ -18,14 +18,7 @@
    "at": "2026-11-28T06:33:22.716Z"
   }
  ],
- "backup": [
-  {
-   "serial": "a8c99a4b1d174c58dec9d9a9",
-   "at": "2026-11-30T18:10:32.860Z",
-   "cred": "eyJzIjoiVXo2MkpKMkdKTU1YWjZ2TlVjQXJFUT09IiwiaSI6ImpUK0JpRXpoZmR3YmlIeXUiLCJ0IjoiYVpHcklkcDczV2NMdncvcjdnM25uQT09IiwiZCI6InJNWlFMbDNkQjFuMEFLTVY5cEdWOCs2NXlKaU5nTDh4cXJoREMyRUNYeGtGVW5kVjFCS3psbXF5K0VhdEVha3BQQmdYRkpneGJZQlB2UlUrT25wY3NnPT0ifQ=="
-  }
- ],
- "backupUrl": "https://script.google.com/macros/s/AKfycbwvdB4PF5_Qiej6uQNvYPFdVoCx58mY8uObFMKtnnOEXXaBxafgiPqXtIIkZsP12bG1vA/exec",
- "signature": "mYi/6YTO7bm6VIterA6+Ruv/RFDNkXPk8IvM4z2EHpB8Y12dKpYyKlr0YK4OEx6LQlj+DNEJ6SewxinvWWAhBQ==",
- "backupSignature": "9VT8tDE4hR+nYqjbRCsLWTPNEL5iBW84vkU1xtqi/4t0dqLgU1dooBq0LP/G0x46DSR/Z/bT5wxivOnHePOgCw=="
+ "backup": [],
+ "signature": "1nTCZGy3yBd9tlzfQklHDdf/6Q83yYtKLCBnDZxWv8B7lQgBLSSqjHabJJFeiNwr8PWPIoyYa4waeeKO8c+hCQ==",
+ "backupSignature": "9wCBwcuYwvTlmArDb+qLs0hqmAqtJKC3ScsXJSdMLdPQhKHJLKlOxSK4W76ktPQsFN8TmU188U5RESk4lMG/AA=="
 }
