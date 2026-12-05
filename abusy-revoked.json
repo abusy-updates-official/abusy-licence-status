@@ -1,7 +1,7 @@
 {
  "product": "ABUSY",
- "seq": 1796471927,
- "issuedAt": "2026-12-05T11:58:47.358Z",
+ "seq": 1796471941,
+ "issuedAt": "2026-12-05T11:59:01.884Z",
  "revoked": [
   {
    "serial": "1b43c710b88ff37e22135cf3",
@@ -24,17 +24,22 @@
  ],
  "backup": [
   {
+   "serial": "aeda3331946adcc9afa5dc12",
+   "at": "2026-12-05T11:59:01.336Z",
+   "cred": "eyJzIjoiOFRUSjVwOWh6cUpLMFNLQkVZOHJCdz09IiwiaSI6IldEZmlLQ0xPaUFVb2JiV3kiLCJ0IjoiblFveTk5b0VnK3NQYnVFOHpWSEZJQT09IiwiZCI6IkR6bWc1RVNsNXU0VVRxdGM2dTZSNzNoVDhCSGxPR1lMVUROY3E1N0ptbEFKbW81U1Z1NFJWZE9zVnBEQS9nR3Z6VUc4Njc2U3MrMVhSMnJnREZ4bkxBPT0ifQ=="
+  },
+  {
    "serial": "c3bd7f7688b01fca3769961c",
    "at": "2026-12-04T09:45:29.503Z",
-   "cred": "eyJzIjoiOTdFWkxpUXovYXlva0NCSk83TTYzUT09IiwiaSI6IjlTaXVDdENPdUgxSkJyd0wiLCJ0IjoiZkRDZDh0OWxwbUp2QjJCaHZPcStlQT09IiwiZCI6Ii9uN0hjU2dqd1hLVkQrTEVGR0FZUVRlZGwwTDhoNzBES0ZkTlczc0M1Q29kK2F1OVRKNEpIeTNEcHdINkdGb1laejlsQVZVZnBiZ1duQjVWTm80Z3N3PT0ifQ=="
+   "cred": "eyJzIjoiR2ZoWWgrM1ZGMncrd1UxcjdwSjNRdz09IiwiaSI6IlpnWTNyQVhpTno0TjVZMkoiLCJ0IjoiRU9GSWx3cGdYNkZlRVAzRWhjMFJIZz09IiwiZCI6IjNUcUFqSEgzdnBsVnNvWjNYdG03Uk0vRWEwa3cxeDdubkFxV0pXRDZSTmVFWkxTbUdpUFEyREJFQXZia25oM3kzeEZwUVNqdlk0L2tZbHI3OGp5b1lRPT0ifQ=="
   },
   {
    "serial": "d5e6915c233c9d7aa4e81015",
    "at": "2026-12-04T09:50:09.341Z",
-   "cred": "eyJzIjoiV1FkWG5kN0lWQmg2b1hwZFdCUWZWQT09IiwiaSI6ImlRUUlJeGY3NGhYbDZKYUEiLCJ0IjoicHFuNFZOUEhNNjlqZEc0dnZweFAzdz09IiwiZCI6IjVwdnMzajU0cmM0SjJaSlJ6K2M0VVBUOW5BYXNoYllMT2FtRHpzQjR2aENHN3JBUlZqRnhtbitzd3Y3VFlBdWJOUjFzOHFjem8vRnVwUCtzSGRidEFnPT0ifQ=="
+   "cred": "eyJzIjoiQjI4Sm5mbi8rL0c3M1FENFhodUkxQT09IiwiaSI6IkVtRXhBYk1vajh0akkrSHgiLCJ0IjoiU1lvM0pNZUNDc1ZMNnJibXdTL1N6Zz09IiwiZCI6Im1NdGFzODVaNUZIVHNNbm1HeVgzUGtIcXZscWhWd0pQOWc2R2dTV3dkL2pRbGFaSTRLQTd6RlR4em83czNXaHFwUTZkeDc5di9BcHU2ZVhydUF4NEFRPT0ifQ=="
   }
  ],
  "backupUrl": "https://script.google.com/macros/s/AKfycbwvdB4PF5_Qiej6uQNvYPFdVoCx58mY8uObFMKtnnOEXXaBxafgiPqXtIIkZsP12bG1vA/exec",
- "signature": "JRQk5QKHsaw2ewH4ufLCzKjtlMyM6kld1e3XX6PJqo9sJp+5AAo6DNjHnVwyjyeYXmLUE6gAVqVwWphxiqH4Dg==",
- "backupSignature": "sVklQI99FFBuQwLXb7GDYMgM6EjSxjnljOAH8TLOWZK3ItAsB5JSnfInry9YecEHVXh6OiQ7X/XyMJehmPgwDQ=="
+ "signature": "2QoT+pos9gmFCIwt2d5wC76LhIeyg5YALTgX/T0cGlaGSJcfpEcEP3S6xR4LsR0wIQV53T35IfpkgHQOVdFWBQ==",
+ "backupSignature": "E1P+BQi4LKwYGKrGU+bCmdYw1EKhAPdnKJMBhoCJsieIvMH1fxEloCe30Mc043xdflpFMgedlkBNTSPf+GYwBQ=="
 }
